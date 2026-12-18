@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Runner 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="ui">
+        <h1>NEON RUNNER</h1>
+        <div id="score">SCORE: 0</div>
+    </div>
+
+    <div id="gameOver">
+        <h2>GAME OVER</h2>
+        <p id="finalScore">Score: 0</p>
+        <button onclick="restartGame()">PLAY AGAIN</button>
+    </div>
+
+    <div id="controls">
+        <button onclick="move(-1)">⬅</button>
+        <button onclick="jump()">⬆</button>
+        <button onclick="move(1)">➡</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
